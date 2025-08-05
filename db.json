@@ -1,0 +1,562 @@
+{
+  "Product": [
+    {
+      "id": "1",
+      "name": "Men's Premium Leather Jacket",
+      "category": "Men",
+      "description": "High-quality genuine leather jacket with a sleek finish and modern fit, perfect for any season.",
+      "price": 299.99,
+      "stock": 10,
+      "image": "https://images.unsplash.com/photo-1731341869905-5ef9bcd272f1?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "2",
+      "name": "Men's Designer Suit",
+      "category": "Men",
+      "description": "Tailored designer suit for formal occasions.",
+      "price": 499.99,
+      "stock": 7,
+      "image": "https://plus.unsplash.com/premium_photo-1683133967272-23e2f5320d9e?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "3",
+      "name": "Men's Luxury Watch",
+      "category": "Men",
+      "description": "Swiss-made luxury watch with leather strap.",
+      "price": 799.99,
+      "stock": 5,
+      "image": "https://images.unsplash.com/photo-1729751150730-56897fcc4411?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "4",
+      "name": "Men's Cashmere Sweater",
+      "category": "Men",
+      "description": "Soft and warm premium cashmere sweater.",
+      "price": 199.99,
+      "stock": 12,
+      "image": "https://images.unsplash.com/photo-1638658702100-494260c5a83d?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "5",
+      "name": "Men's Italian Leather Shoes",
+      "category": "Men",
+      "description": "Handcrafted Italian leather dress shoes.",
+      "price": 349.99,
+      "stock": 8,
+      "image": "https://images.unsplash.com/photo-1653868250450-b83e6263d427?q=80&w=2164&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "6",
+      "name": "Men's Silk Tie Set",
+      "category": "Men",
+      "description": "Elegant silk tie set for business and formal wear.",
+      "price": 89.99,
+      "stock": 20,
+      "image": "https://media.istockphoto.com/id/518621111/photo/ties-on-a-wooden-background.jpg?s=612x612&w=0&k=20&c=tAEw_S1adTE9SGDZufi4vbypdvPjEyosYdH3qs14yzU="
+    },
+    {
+      "id": "7",
+      "name": "Men's Designer Sunglasses",
+      "category": "Men",
+      "description": "Polarized designer sunglasses with UV protection.",
+      "price": 159.99,
+      "stock": 15,
+      "image": "https://images.unsplash.com/photo-1633351813330-f4ba356bcb2c?q=80&w=2070&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+    },
+    {
+      "id": "8",
+      "name": "Men's Premium Wool Coat",
+      "category": "Men",
+      "description": "Stylish and warm wool coat for winter.",
+      "price": 299.99,
+      "stock": 9,
+      "image": "https://images.unsplash.com/photo-1519027356316-9f99e11d8bac?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8NjN8fE1lbidzJTIwUHJlbWl1bSUyMFdvb2wlMjBDb2F0fGVufDB8fDB8fHww"
+    },
+    {
+      "id": "9",
+      "name": "Men's Leather Wallet",
+      "category": "Men",
+      "description": "Compact and durable leather wallet.",
+      "price": 79.99,
+      "stock": 25,
+      "image": "https://images.unsplash.com/photo-1584723346115-fa626cd9ea08?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8ODd8fE1lbidzJTIwTGVhdGhlciUyMFdhbGxldHxlbnwwfHwwfHx8MA%3D%3D"
+    },
+    {
+      "id": "10",
+      "name": "Men's Premium Denim Jeans",
+      "category": "Men",
+      "description": "Comfortable and stylish premium denim jeans.",
+      "price": 119.99,
+      "stock": 18,
+      "image": "https://images.unsplash.com/photo-1560243563-062bfc001d68?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MjB8fE1lbidzJTIwUHJlbWl1bSUyMERlbmltJTIwSmVhbnN8ZW58MHx8MHx8fDA%3D"
+    },
+    {
+      "id": "11",
+      "name": "Men's Formal Dress Shirt",
+      "category": "Men",
+      "description": "Crisp white dress shirt made from premium cotton.",
+      "price": 89.99,
+      "stock": 20,
+      "image": "https://images.unsplash.com/photo-1603252109360-909baaf261c7?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8MzZ8fE1lbidzJTIwRm9ybWFsJTIwRHJlc3MlMjBTaGlydHxlbnwwfHwwfHx8MA%3D%3D"
+    },
+    {
+      "id": "12",
+      "name": "Men's Leather Briefcase",
+      "category": "Men",
+      "description": "Premium leather briefcase with multiple compartments.",
+      "price": 249.99,
+      "stock": 7,
+      "image": "https://images.unsplash.com/photo-1720883656814-ac01fa8c63c6?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8ODJ8fCUyMk1lbidzJTIwTGVhdGhlciUyMEJyaWVmY2FzZXxlbnwwfHwwfHx8MA%3D%3D"
+    },
+    {
+      "id": "13",
+      "name": "Men's Designer Belt",
+      "category": "Men",
+      "description": "Stylish designer leather belt with metal buckle.",
+      "price": 99.99,
+      "stock": 22,
+      "image": "https://images.unsplash.com/photo-1624222247344-550fb60583dc?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8ODR8fE1lbidzJTIwRGVzaWduZXIlMjBCZWx0fGVufDB8fDB8fHww"
+    },
+    {
+      "id": "14",
+      "name": "Men's Luxury Cufflinks",
+      "category": "Men",
+      "description": "Elegant cufflinks made of sterling silver.",
+      "price": 149.99,
+      "stock": 30,
+      "image": "https://i.etsystatic.com/5728087/r/il/022dd8/4285148484/il_570xN.4285148484_r9jl.jpg"
+    },
+    {
+      "id": "15",
+      "name": "Men's Premium Hoodie",
+      "category": "Men",
+      "description": "Soft and warm hoodie made from premium fabric.",
+      "price": 129.99,
+      "stock": 25,
+      "image": "https://static-01.daraz.com.bd/p/248189713812bcf9c8af4ff97910b955.jpg"
+    },
+    {
+      "id": "15",
+      "name": "Women's Elegant Evening Dress",
+      "category": "Women",
+      "description": "Stylish evening dress perfect for special occasions.",
+      "price": 199.99,
+      "stock": 12,
+      "image": "https://media.istockphoto.com/id/1675467977/photo/fashion-woman-in-red-flying-dress-with-afro-hairstyle-dark-skinned-model-in-silk-long-gown.jpg?s=612x612&w=0&k=20&c=TCOnGP9HKGxIkUJmG9rHiPAOW3Sh2Ij-oculowEr_1U="
+    },
+    {
+      "id": "16",
+      "name": "Women's Casual Blouse",
+      "category": "Women",
+      "description": "Lightweight blouse for everyday wear.",
+      "price": 49.99,
+      "stock": 25,
+      "image": "https://media.istockphoto.com/id/1396133681/photo/female-model-wearing-beige-camisole-cotton-top-and-black-trousers-classic-and-simple-summer.jpg?s=2048x2048&w=is&k=20&c=8k1mfj68u5zZDs_EmVerD0KM76jT54y37pElIpxiF7o="
+    },
+    {
+      "id": "17",
+      "name": "Women's Leather Handbag",
+      "category": "Women",
+      "description": "Premium leather handbag with ample space.",
+      "price": 129.99,
+      "stock": 18,
+      "image": "https://eske.in/cdn/shop/articles/The_Epitome_of_Luxury_Unveiling_the_World_of_Designer_Leather_Handbags_for_Women_1200x1200.png?v=1716534382"
+    },
+    {
+      "id": "18",
+      "name": "Women's Designer Heels",
+      "category": "Women",
+      "description": "Elegant heels designed for comfort and style.",
+      "price": 159.99,
+      "stock": 10,
+      "image": "https://altoo.io/live01/wp-content/uploads/2023/10/Luxury-shoes.jpg"
+    },
+    {
+      "id": "19",
+      "name": "Women's Summer Dress",
+      "category": "Women",
+      "description": "Light and breezy summer dress.",
+      "price": 69.99,
+      "stock": 30,
+      "image": "https://www.studiomarcia.eu/files/mf/7d393204b8b75b44b7d984a3660495be_IMG_5042.jpg"
+    },
+    {
+      "id": "20",
+      "name": "Women's Denim Jacket",
+      "category": "Women",
+      "description": "Classic denim jacket with a modern fit.",
+      "price": 89.99,
+      "stock": 22,
+      "image": "https://media.cnn.com/api/v1/images/stellar/prod/best-denim-jackets-cnnu-1.jpg?c=16x9&q=h_833,w_1480,c_fill"
+    },
+    {
+      "id": "21",
+      "name": "Women's Sports Sneakers",
+      "category": "Women",
+      "description": "Comfortable sneakers perfect for workouts.",
+      "price": 79.99,
+      "stock": 15,
+      "image": "https://cdn.luxe.digital/media/20240625085909/most-expensive-sneakers-luxe-digital-1200x600.jpg"
+    },
+    {
+      "id": "22",
+      "name": "Women's Wool Scarf",
+      "category": "Women",
+      "description": "Warm wool scarf for chilly days.",
+      "price": 39.99,
+      "stock": 18,
+      "image": "https://example.com/images/womens-wool-scarf.jpg"
+    },
+    {
+      "id": "23",
+      "name": "Women's Classic Watch",
+      "category": "Women",
+      "description": "Elegant watch with a leather strap.",
+      "price": 149.99,
+      "stock": 14,
+      "image": "https://example.com/images/womens-classic-watch.jpg"
+    },
+    {
+      "id": "24",
+      "name": "Women's Cotton T-shirt",
+      "category": "Women",
+      "description": "Soft and breathable cotton T-shirt.",
+      "price": 29.99,
+      "stock": 40,
+      "image": "https://example.com/images/womens-cotton-tshirt.jpg"
+    },
+    {
+      "id": "25",
+      "name": "Women's Leather Boots",
+      "category": "Women",
+      "description": "Premium leather boots for all seasons.",
+      "price": 179.99,
+      "stock": 12,
+      "image": "https://example.com/images/womens-leather-boots.jpg"
+    },
+    {
+      "id": "26",
+      "name": "Women's Silk Scarf",
+      "category": "Women",
+      "description": "Elegant silk scarf with beautiful prints.",
+      "price": 59.99,
+      "stock": 20,
+      "image": "https://example.com/images/womens-silk-scarf.jpg"
+    },
+    {
+      "id": "27",
+      "name": "Women's Casual Pants",
+      "category": "Women",
+      "description": "Comfortable and stylish casual pants.",
+      "price": 69.99,
+      "stock": 25,
+      "image": "https://example.com/images/womens-casual-pants.jpg"
+    },
+    {
+      "id": "28",
+      "name": "Women's Designer Necklace",
+      "category": "Women",
+      "description": "Beautiful designer necklace to complement any outfit.",
+      "price": 129.99,
+      "stock": 30,
+      "image": "https://example.com/images/womens-designer-necklace.jpg"
+    },
+    {
+      "id": "29",
+      "name": "Women's Leather Belt",
+      "category": "Women",
+      "description": "Stylish and durable leather belt.",
+      "price": 39.99,
+      "stock": 35,
+      "image": "https://example.com/images/womens-leather-belt.jpg"
+    },
+    {
+      "id": "30",
+      "name": "Men's Running Shoes",
+      "category": "Footwear",
+      "description": "Lightweight and comfortable running shoes.",
+      "price": 89.99,
+      "stock": 20,
+      "image": "https://example.com/images/mens-running-shoes.jpg"
+    },
+    {
+      "id": "31",
+      "name": "Women's High Heels",
+      "category": "Footwear",
+      "description": "Elegant high heels for formal occasions.",
+      "price": 149.99,
+      "stock": 15,
+      "image": "https://example.com/images/womens-high-heels.jpg"
+    },
+    {
+      "id": "32",
+      "name": "Men's Casual Sneakers",
+      "category": "Footwear",
+      "description": "Comfortable sneakers for everyday use.",
+      "price": 79.99,
+      "stock": 30,
+      "image": "https://example.com/images/mens-casual-sneakers.jpg"
+    },
+    {
+      "id": "33",
+      "name": "Women's Sandals",
+      "category": "Footwear",
+      "description": "Stylish sandals perfect for summer.",
+      "price": 59.99,
+      "stock": 25,
+      "image": "https://example.com/images/womens-sandals.jpg"
+    },
+    {
+      "id": "34",
+      "name": "Men's Leather Boots",
+      "category": "Footwear",
+      "description": "Durable leather boots for rugged use.",
+      "price": 179.99,
+      "stock": 10,
+      "image": "https://example.com/images/mens-leather-boots.jpg"
+    },
+    {
+      "id": "35",
+      "name": "Women's Running Shoes",
+      "category": "Footwear",
+      "description": "Breathable and supportive running shoes.",
+      "price": 89.99,
+      "stock": 18,
+      "image": "https://example.com/images/womens-running-shoes.jpg"
+    },
+    {
+      "id": "36",
+      "name": "Men's Formal Shoes",
+      "category": "Footwear",
+      "description": "Classic formal shoes for office and events.",
+      "price": 139.99,
+      "stock": 14,
+      "image": "https://example.com/images/mens-formal-shoes.jpg"
+    },
+    {
+      "id": "37",
+      "name": "Women's Ballet Flats",
+      "category": "Footwear",
+      "description": "Comfortable and chic ballet flats.",
+      "price": 49.99,
+      "stock": 28,
+      "image": "https://example.com/images/womens-ballet-flats.jpg"
+    },
+    {
+      "id": "38",
+      "name": "Men's Hiking Shoes",
+      "category": "Footwear",
+      "description": "Sturdy hiking shoes for outdoor adventures.",
+      "price": 129.99,
+      "stock": 12,
+      "image": "https://example.com/images/mens-hiking-shoes.jpg"
+    },
+    {
+      "id": "39",
+      "name": "Women's Slip-On Sneakers",
+      "category": "Footwear",
+      "description": "Easy-to-wear slip-on sneakers for casual days.",
+      "price": 69.99,
+      "stock": 22,
+      "image": "https://example.com/images/womens-slip-on-sneakers.jpg"
+    },
+    {
+      "id": "40",
+      "name": "Leather Messenger Bag",
+      "category": "Bags & Accessories",
+      "description": "Classic leather messenger bag with adjustable strap.",
+      "price": 149.99,
+      "stock": 20,
+      "image": "https://example.com/images/leather-messenger-bag.jpg"
+    },
+    {
+      "id": "41",
+      "name": "Canvas Backpack",
+      "category": "Bags & Accessories",
+      "description": "Durable canvas backpack perfect for everyday use.",
+      "price": 89.99,
+      "stock": 35,
+      "image": "https://example.com/images/canvas-backpack.jpg"
+    },
+    {
+      "id": "42",
+      "name": "Women's Tote Bag",
+      "category": "Bags & Accessories",
+      "description": "Spacious tote bag made from eco-friendly materials.",
+      "price": 79.99,
+      "stock": 40,
+      "image": "https://example.com/images/womens-tote-bag.jpg"
+    },
+    {
+      "id": "43",
+      "name": "Men's Wallet",
+      "category": "Bags & Accessories",
+      "description": "Slim leather wallet with multiple card slots.",
+      "price": 49.99,
+      "stock": 50,
+      "image": "https://example.com/images/mens-wallet.jpg"
+    },
+    {
+      "id": "44",
+      "name": "Sunglasses",
+      "category": "Bags & Accessories",
+      "description": "UV-protected stylish sunglasses.",
+      "price": 59.99,
+      "stock": 30,
+      "image": "https://example.com/images/sunglasses.jpg"
+    },
+    {
+      "id": "45",
+      "name": "Leather Belt",
+      "category": "Bags & Accessories",
+      "description": "Durable leather belt with classic buckle.",
+      "price": 39.99,
+      "stock": 45,
+      "image": "https://example.com/images/leather-belt.jpg"
+    },
+    {
+      "id": "46",
+      "name": "Women's Clutch Bag",
+      "category": "Bags & Accessories",
+      "description": "Elegant clutch bag perfect for evenings.",
+      "price": 69.99,
+      "stock": 25,
+      "image": "https://example.com/images/womens-clutch-bag.jpg"
+    },
+    {
+      "id": "47",
+      "name": "Travel Duffel Bag",
+      "category": "Bags & Accessories",
+      "description": "Spacious duffel bag for weekend trips.",
+      "price": 99.99,
+      "stock": 15,
+      "image": "https://example.com/images/travel-duffel-bag.jpg"
+    },
+    {
+      "id": "48",
+      "name": "Keychain Set",
+      "category": "Bags & Accessories",
+      "description": "Set of stylish keychains for keys and bags.",
+      "price": 14.99,
+      "stock": 60,
+      "image": "https://example.com/images/keychain-set.jpg"
+    },
+    {
+      "id": "49",
+      "name": "Smartwatch Strap",
+      "category": "Bags & Accessories",
+      "description": "Comfortable replacement strap for smartwatches.",
+      "price": 24.99,
+      "stock": 40,
+      "image": "https://example.com/images/smartwatch-strap.jpg"
+    },
+    {
+      "id": "50",
+      "name": "Men's Classic Black Suit",
+      "category": "Formal & Occasion Wear",
+      "description": "Tailored black suit perfect for formal events.",
+      "price": 299.99,
+      "stock": 15,
+      "image": "https://example.com/images/mens-classic-black-suit.jpg"
+    },
+    {
+      "id": "51",
+      "name": "Women's Evening Gown",
+      "category": "Formal & Occasion Wear",
+      "description": "Elegant evening gown for special occasions.",
+      "price": 349.99,
+      "stock": 12,
+      "image": "https://example.com/images/womens-evening-gown.jpg"
+    },
+    {
+      "id": "52",
+      "name": "Men's Formal Dress Shirt",
+      "category": "Formal & Occasion Wear",
+      "description": "Crisp white dress shirt made with premium cotton.",
+      "price": 59.99,
+      "stock": 40,
+      "image": "https://example.com/images/mens-formal-dress-shirt.jpg"
+    },
+    {
+      "id": "53",
+      "name": "Women's Cocktail Dress",
+      "category": "Formal & Occasion Wear",
+      "description": "Chic cocktail dress with a modern design.",
+      "price": 179.99,
+      "stock": 20,
+      "image": "https://example.com/images/womens-cocktail-dress.jpg"
+    },
+    {
+      "id": "54",
+      "name": "Men's Tuxedo",
+      "category": "Formal & Occasion Wear",
+      "description": "Classic tuxedo with satin lapels for elegant occasions.",
+      "price": 399.99,
+      "stock": 10,
+      "image": "https://example.com/images/mens-tuxedo.jpg"
+    },
+    {
+      "id": "55",
+      "name": "Women's Formal Blazer",
+      "category": "Formal & Occasion Wear",
+      "description": "Tailored blazer ideal for office and formal meetings.",
+      "price": 129.99,
+      "stock": 18,
+      "image": "https://example.com/images/womens-formal-blazer.jpg"
+    },
+    {
+      "id": "56",
+      "name": "Men's Dress Pants",
+      "category": "Formal & Occasion Wear",
+      "description": "Slim-fit dress pants made with premium fabric.",
+      "price": 89.99,
+      "stock": 25,
+      "image": "https://example.com/images/mens-dress-pants.jpg"
+    },
+    {
+      "id": "57",
+      "name": "Women's Evening Shawl",
+      "category": "Formal & Occasion Wear",
+      "description": "Elegant shawl to complement formal dresses.",
+      "price": 59.99,
+      "stock": 30,
+      "image": "https://example.com/images/womens-evening-shawl.jpg"
+    },
+    {
+      "id": "57",
+      "name": "Men's Formal Tie",
+      "category": "Formal & Occasion Wear",
+      "description": "Silk tie available in various colors.",
+      "price": 29.99,
+      "stock": 50,
+      "image": "https://example.com/images/mens-formal-tie.jpg"
+    },
+    {
+      "id": "59",
+      "name": "Women's Formal Pumps",
+      "category": "Formal & Occasion Wear",
+      "description": "Comfortable and stylish pumps for formal events.",
+      "price": 139.99,
+      "stock": 22,
+      "image": "https://example.com/images/womens-formal-pumps.jpg"
+    },
+    {
+      "id": "60",
+      "name": "Italian Tailored Wool Suit",
+      "description": "Crafted from 100% Italian wool, this suit offers impeccable tailoring and a luxurious finish, perfect for high-profile events and business meetings.",
+      "price": 1200,
+      "stock": 15,
+      "category": "Formal & Occasion Wear",
+      "image": "images/italian_wool_suit.jpg"
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "username": "Ajsal",
+      "email": "ajsal@gmail.com",
+      "password": "123456789",
+      "confirmPassword": "123456789"
+    }
+  ]
+}
